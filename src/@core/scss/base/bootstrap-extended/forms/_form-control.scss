@@ -1,0 +1,80 @@
+.form-control {
+    &::placeholder {
+        transition: all 0.2s ease;
+    }
+
+    &:focus {
+        &::placeholder {
+            transform: translate(5px);
+            transition: all 0.2s ease;
+        }
+        &:valid,
+        &.is-valid {
+            box-shadow: $input-focus-box-shadow;
+        }
+    }
+}
+
+.form-control-plaintext {
+    &:focus {
+        outline: none;
+    }
+}
+
+// Text area line height
+textarea {
+    &.form-control {
+        line-height: 1.6rem;
+        padding: 0.8rem 1rem !important;
+    }
+
+    &.form-control-sm {
+        padding: 0.4rem 0.857rem !important;
+    }
+
+    &.form-control-lg {
+        padding: 1rem 1.143rem !important;
+    }
+}
+
+.phoneInput {
+    &:focus {
+        color: #6e6b7b;
+        background-color: #fff;
+        border-color: #0e4d90 !important;
+        outline: 0;
+        box-shadow: $input-focus-box-shadow !important;
+    }
+    // &:valid,
+    &.is-valid {
+        box-shadow: $input-focus-box-shadow;
+    }
+    &.is-invalid {
+        border-color: #ea5455 !important;
+    }
+}
+
+.flag-border {
+    &:focus {
+        color: #6e6b7b;
+        background-color: #fff;
+        border-color: #0e4d90 !important;
+        outline: 0;
+        box-shadow: $input-focus-box-shadow !important;
+    }
+    // &:valid,
+    &.is-valid {
+        box-shadow: $input-focus-box-shadow;
+    }
+    &.is-invalid {
+        border-color: #ea5455 !important;
+    }
+}
+// .react-tel-input .selected-flag {
+//     outline: none;
+//     position: relative;
+//     width: 40px;
+//     height: 100%;
+//     padding: 0 0 0 10px;
+//     border-radius: 3px 0 0 3px;
+// }

@@ -1,0 +1,19 @@
+{
+    "compilerOptions": {
+      "ignoreDeprecations": "6.0",
+      "baseUrl": "src",
+      "paths": {
+      "@src/*": ["./*"],
+      "@assets/*": ["assets/*"],
+      "@components/*": ["@core/components/*"],
+      "@layouts/*": ["@core/layouts/*"],
+      "@store/*": ["redux/*"],
+      "@styles/*": ["@core/scss/*"],
+      "@configs/*": ["configs/*"],
+      "@utils/*": ["utility/Utils/*"],
+      "@hooks/*": ["utility/hooks/*"],
+      "@service/*": ["service/*"]
+    }
+    }
+  }
+  

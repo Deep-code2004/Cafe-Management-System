@@ -1,0 +1,405 @@
+@import '../../../base/bootstrap-extended/include';
+@import '../../../base/components/include';
+@import '../../../base/bootstrap-extended/variables';
+
+.dark-layout {
+    .dx-datagrid {
+        font: 20px;
+        background-color: $dark-dev-exp-background-color;
+        color: $dark-dev-exp-color;
+    }
+    .dx-editor-cell .dx-texteditor .dx-texteditor-input {
+        background-color: $dark-dev-exp-background-color;
+        color: #d0d6d1;
+    }
+    .dx-datagrid-content .dx-datagrid-table .dx-row .dx-editor-cell .dx-texteditor,
+    .dx-datagrid-content .dx-datagrid-table .dx-row .dx-editor-cell .dx-texteditor-container {
+        background-color: $dark-dev-exp-background-color;
+        color: $dark-dev-exp-color;
+    }
+    .dx-toolbar-items-container {
+        background-color: $dark-dev-exp-background-color;
+        color: $dark-dev-exp-color;
+    }
+    .dx-datagrid .dx-column-lines > td {
+        border-color: $dark-dev-exp-border-color;
+    }
+    .dx-datagrid-borders > .dx-datagrid-headers,
+    .dx-datagrid-borders > .dx-datagrid-rowsview,
+    .dx-datagrid-borders > .dx-datagrid-total-footer {
+        border-color: $dark-dev-exp-border-color;
+    }
+    .dx-datagrid-borders > .dx-datagrid-filter-panel {
+        border-color: $dark-dev-exp-border-color;
+    }
+    .dx-filterbuilder {
+        border-color: $dark-dev-exp-border-color;
+    }
+    .dx-popup-wrapper > .dx-overlay-content {
+        background: $dark-dev-exp-background-color !important;
+    }
+    .dx-filterbuilder-group {
+        background: $dark-dev-exp-background-color !important;
+    }
+
+    .dx-filterbuilder .dx-filterbuilder-group .dx-filterbuilder-text {
+        color: #d6d2d0;
+    }
+    .dx-filterbuilder .dx-filterbuilder-group .dx-icon-plus {
+        color: $dark-dev-exp-color;
+    }
+    .dx-filterbuilder .dx-filterbuilder-group .dx-icon-remove {
+        color: $dark-dev-exp-color;
+    }
+    .dx-treeview-node-container .dx-widget {
+        color: $dark-dev-exp-color;
+    }
+    .dx-treeview-item .dx-treeview-item-content span {
+        color: $dark-dev-exp-color;
+    }
+    .dx-item-content.dx-list-item-content {
+        color: $dark-dev-exp-color;
+    }
+    .dx-icon-export-to {
+        color: $dark-dev-exp-color;
+    }
+    .dx-icon-right {
+        color: $dark-dev-exp-color;
+    }
+    .dx-checkbox-icon {
+        border-color: $dark-dev-exp-color;
+    }
+    .dx-treeview ul {
+        padding-left: 0px;
+    }
+    .dx-popup-wrapper > .dx-overlay-content {
+        border-color: $dark-dev-exp-border-color;
+    }
+    .dx-popup-title {
+        border-color: $dark-dev-exp-border-color;
+    }
+    .dx-toolbar-after .dx-button {
+        border-color: $dark-dev-exp-border-color;
+        background: $dark-dev-exp-background-color !important;
+        color: $dark-dev-exp-color;
+    }
+
+    .dx-button-mode-text .dx-icon {
+        color: $dark-dev-exp-color;
+    }
+    .dx-button-content {
+        color: $dark-dev-exp-color;
+    }
+    .dx-texteditor-input {
+        background: $dark-dev-exp-background-color !important;
+        color: #d0d6d1 !important;
+    }
+    .dark-layout .dx-toolbar-after .dx-button {
+        background: $dark-dev-exp-background-color !important;
+        color: $dark-dev-exp-color;
+    }
+
+    // selected row in dev grid table csss
+
+    .dx-datagrid-checkbox-size.dx-checkbox-checked .dx-checkbox-icon {
+        border: 1px solid #0e4d90;
+        background: #0e4d90 !important;
+        color: $dark-dev-exp-color;
+    }
+    .dx-popup-content .dx-datagrid-checkbox-size.dx-checkbox-checked .dx-checkbox-icon {
+        border: 1px solid #0e4d90;
+        background: #084eda !important;
+        color: $dark-dev-exp-color;
+    }
+    // .dx-checkbox-icon {
+    //     background: $dark-dev-exp-color !important;
+    // }
+    // .dx-context-menu-container-border {
+    //     background: $dark-dev-exp-color !important;
+    //     color: black;
+    // }
+    .dx-datagrid-filter-row {
+        background: $dark-dev-exp-background-color;
+    }
+    .dx-datagrid-header-panel {
+        background: $dark-dev-exp-background-color;
+    }
+    // .dx-dropdowneditor-icon {
+    //     background: $dark-dev-exp-background-color;
+    // }
+
+    .dx-dropdowneditor-icon {
+        background-position: center;
+        background-repeat: no-repeat;
+        color: #d0d6d1;
+        background-color: $dark-dev-exp-background-color;
+        font: 18px/18px DXIcons;
+        width: 18px;
+        height: 100%;
+        text-align: center;
+    }
+    .dx-rtl .dx-datagrid-rowsview .dx-selection.dx-row > td:not(.dx-focused).dx-datagrid-group-space,
+    .dx-rtl .dx-datagrid-rowsview .dx-selection.dx-row:hover > td:not(.dx-focused).dx-datagrid-group-space {
+        border-left-color: #d7d4f3;
+    }
+
+    .dx-datagrid-rowsview .dx-selection.dx-row:not(.dx-row-lines) > td,
+    .dx-datagrid-rowsview .dx-selection.dx-row:hover:not(.dx-row-lines) > td {
+        border-bottom: 1px solid #d7d4f3;
+        border-top: 1px solid #d7d4f3;
+    }
+
+    .dx-datagrid-rowsview .dx-selection.dx-row > td.dx-datagrid-group-space,
+    .dx-datagrid-rowsview .dx-selection.dx-row:hover > td.dx-datagrid-group-space {
+        border-right-color: #d7d4f3;
+    }
+
+    .dx-datagrid-rowsview .dx-selection.dx-row > td,
+    .dx-datagrid-rowsview .dx-selection.dx-row:hover > td {
+        background-color: rgb(133, 142, 163);
+        color: #080808;
+    }
+
+    .dx-datagrid-table
+        .dx-data-row.dx-state-hover:not(.dx-selection):not(.dx-row-inserted):not(.dx-row-removed):not(.dx-edit-row)
+        > td:not(.dx-focused) {
+        background-color: #443c89;
+        color: #333;
+    }
+    // .dx-state-hover {
+    //     // background-color: #443c89;
+    //     // background-color: red;
+    //     color: white;
+    // }
+    .dx-context-menu .dx-submenu {
+        // background-color: #655ccf;
+        background-color: $dark-dev-exp-color;
+        color: rgb(41, 37, 37);
+    }
+    // .dx-popup-content{}
+    .dx-calendar {
+        background-color: $dark-dev-exp-color;
+    }
+    .dx-button-mode-contained {
+        background-color: $dark-dev-exp-color;
+    }
+    .dx-widget {
+        color: $dark-dev-exp-color;
+    }
+    .dx-treeview-item-with-checkbox .dx-treeview-item {
+        color: $dark-dev-exp-color;
+    }
+    .dx-filter-menu.dx-menu .dx-menu-item .dx-menu-item-content {
+        padding: 10px 5px 7px;
+    }
+
+    .dx-pager .dx-page-sizes .dx-selection,
+    .dx-pager .dx-pages .dx-selection {
+        background-color: $light-dev-exp-main-blue-color;
+    }
+    .dx-datagrid-filter-panel .dx-icon-filter {
+        color: white;
+    }
+    .dx-datagrid-filter-panel .dx-datagrid-filter-panel-clear-filter,
+    .dx-datagrid-filter-panel .dx-datagrid-filter-panel-text {
+        color: white;
+    }
+    .dx-datagrid-headers {
+        color: $dark-dev-exp-color;
+    }
+
+    .dx-datagrid .dx-header-filter::before {
+        color: rgba(255, 255, 255, 0.7);
+        // color: #757575;
+    }
+
+    .dx-group-panel-message {
+        color: white;
+    }
+
+    .dx-datagrid-container.dx-filter-menu .dx-menu-item-has-icon .dx-icon,
+    .dx-datagrid.dx-filter-menu .dx-menu-item-has-icon .dx-icon {
+        color: white;
+    }
+    .dx-datagrid-headers .dx-datagrid-table .dx-row > td .dx-sort,
+    .dx-datagrid-headers .dx-datagrid-table .dx-row > td .dx-sort-indicator,
+    .dx-datagrid-headers .dx-datagrid-table .dx-row > td:hover .dx-datagrid-text-content {
+        color: $dark-dev-exp-color;
+    }
+
+    .dx-datagrid-rowsview .dx-row.dx-group-row td {
+        background-color: $dark-dev-exp-background-color;
+        color: $dark-dev-exp-color;
+    }
+    .dx-datagrid .dx-header-filter::before {
+        // color: white;
+        color: #757575;
+    }
+    .dx-datagrid-group-opened {
+        color: #d4d4d4;
+    }
+    .dx-datagrid-group-closed {
+        color: #d4d4d4;
+    }
+
+    .dx-datagrid .dx-row-lines > td {
+        border-bottom: 1px solid $dark-dev-exp-border-color;
+    }
+    .dx-datagrid-summary-item {
+        color: $dark-dev-exp-color;
+    }
+    // .dx-scrollbar-hoverable{
+    //     background-color: $dark-dev-exp-color;
+    // }
+    .dx-datagrid-headers .dx-datagrid-table .dx-row > td {
+        border-bottom: 1px solid $dark-dev-exp-border-color;
+        line-height: 16px;
+        font-weight: 500;
+        font-size: 13px;
+    }
+    .dx-datagrid-drop-highlight > td {
+        background: $dark-dev-exp-background-color !important;
+        color: white;
+    }
+    .dark-layout .dx-submenu .dx-icon {
+        color: black !important;
+    }
+
+    .dx-submenu {
+        background-color: $dark-dev-exp-background-color !important;
+        color: white !important;
+    }
+
+    .dx-submenu .dx-menu-item-text {
+        color: white !important;
+    }
+    .dx-submenu .dx-menu-item-selected {
+        background-color: #7885a969 !important;
+    }
+
+    // .dx-list-select-all-label{
+    //     color: #080808 !important;
+    // }
+    .dx-datagrid-search-panel .dx-placeholder {
+        color: #ffffff;
+    }
+
+    .dx-searchbox .dx-icon-search::before {
+        color: #ffffff;
+    }
+
+    .dx-treeview-toggle-item-visibility {
+        color: white !important;
+    }
+
+    .dx-item-content.dx-list-item-content {
+        color: white !important;
+    }
+
+    .dx-scrollview-content {
+        background-color: $dark-dev-exp-background-color !important;
+    }
+}
+
+//  regular light theme
+
+.dx-datagrid-checkbox-size.dx-checkbox-checked .dx-checkbox-icon {
+    border: 1px solid $primary;
+    background-color: $primary;
+    color: white;
+}
+.dx-checkbox-checked .dx-checkbox-icon {
+    border: 1px solid $primary;
+    background-color: $primary;
+    color: white;
+}
+
+.dx-rtl .dx-datagrid-rowsview .dx-selection.dx-row > td:not(.dx-focused).dx-datagrid-group-space,
+.dx-rtl .dx-datagrid-rowsview .dx-selection.dx-row:hover > td:not(.dx-focused).dx-datagrid-group-space {
+    border-left-color: #d7d4f3;
+}
+
+.dx-datagrid-rowsview .dx-selection.dx-row:not(.dx-row-lines) > td,
+.dx-datagrid-rowsview .dx-selection.dx-row:hover:not(.dx-row-lines) > td {
+    border-bottom: 1px solid #d7d4f3;
+    border-top: 1px solid #d7d4f3;
+}
+
+.dx-datagrid-rowsview .dx-selection.dx-row > td.dx-datagrid-group-space,
+.dx-datagrid-rowsview .dx-selection.dx-row:hover > td.dx-datagrid-group-space {
+    border-right-color: #d7d4f3;
+}
+
+.dx-datagrid-rowsview .dx-selection.dx-row > td,
+.dx-datagrid-rowsview .dx-selection.dx-row:hover > td {
+    background-color: rgb(224, 241, 232);
+    color: #232323;
+}
+
+.dx-datagrid-table
+    .dx-data-row.dx-state-hover:not(.dx-selection):not(.dx-row-inserted):not(.dx-row-removed):not(.dx-edit-row)
+    > td:not(.dx-focused) {
+    background-color: #d7d4f3;
+    color: #333;
+}
+
+.dx-datagrid {
+    font: 20px;
+    // background-color: $dark-dev-exp-background-color;
+    // color: #fff;
+}
+
+.dx-pager .dx-page-sizes .dx-selection,
+.dx-pager .dx-pages .dx-selection {
+    background-color: $primary;
+}
+.dx-datagrid-filter-panel .dx-icon-filter {
+    color: $primary;
+}
+.dx-datagrid-filter-panel .dx-datagrid-filter-panel-clear-filter,
+.dx-datagrid-filter-panel .dx-datagrid-filter-panel-text {
+    color: $primary;
+}
+.dx-checkbox-icon {
+    margin-top: 0.0825rem;
+    background-color: #fff;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    border: 1px solid #d8d6de;
+}
+.dx-button-mode-text.dx-button-default {
+    color: $primary;
+}
+[dir='ltr'] ol,
+[dir='ltr'] ul {
+    padding-left: 0;
+}
+.dark-layout .dx-list-item .dx-icon {
+    color: $dark-dev-exp-color;
+}
+.dark-layout .dx-item-content.dx-list-item-content {
+    color: white !important;
+}
+
+// .dx-datagrid .dx-row > td {
+//     padding: 4px 11px;
+//     font-size: 14px;
+//     line-height: 16px;
+// }
+
+.dx-datagrid .dx-datagrid-table .dx-header-row > td {
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.dx-loadpanel-content {
+    transition: all 0s ease 0s !important;
+}
+.dx-datagrid-focus-overlay {
+    display: none;
+}
+.dx-datagrid-drop-highlight > td {
+    background: #fff !important;
+    color: rgba(0, 0, 0, 0.54);
+}

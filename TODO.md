@@ -1,0 +1,1 @@
+# TODO: Run Admin Dashboard Smoothly\n\n- [ ] 1. Clean node_modules ✓ (running)\n- [ ] 2. Edit package.json\n- [ ] 3. Edit vite.config.js\n- [ ] 4. npm install\n- [ ] 5. npm start\n- [ ] 6. Verify browser
